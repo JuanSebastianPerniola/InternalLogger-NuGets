@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>InternalLogger</id>
+    <version>1.0.0</version>
+    <authors>InternalLogger</authors>
+    <description>Package Description</description>
+    <repository type="git" commit="0246c6969fb0e7649ce9c1bf52ae2d9147eec810" />
+    <dependencies>
+      <group targetFramework="net9.0" />
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="C:\Users\juan\Desktop\InternalLogger-NuGets\bin\Release\net9.0\InternalLogger.dll" target="lib\net9.0\InternalLogger.dll" />
+  </files>
+</package>
